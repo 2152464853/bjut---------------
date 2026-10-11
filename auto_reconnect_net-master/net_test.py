@@ -52,7 +52,7 @@ if result_len2==0:
         from bjutNet.bjutNet import bjutNet 
 
         # 【务必修改】：填入你手动测试成功的账号（带@campus）和密码
-        net = bjutNet('S202588108@campus', 'Beigongda!123')
+        net = bjutNet('你的学号', '你的密码')
         res = net.login_ipv4()
 
         print("后台登录执行完毕，返回结果：", res, "\n")
