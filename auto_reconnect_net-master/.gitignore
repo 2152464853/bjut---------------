@@ -1,1 +1,8 @@
 .idea/*
+.env
+config.json
+run_log.txt*
+__pycache__/
+*.py[cod]
+.runtime/
+config.json.bak

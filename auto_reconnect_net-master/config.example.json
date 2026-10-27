@@ -1,0 +1,17 @@
+{
+  "school": "bjut",
+  "account_env": "CAMPUS_ACCOUNT",
+  "password_env": "CAMPUS_PASSWORD",
+  "check_urls": [
+    "https://www.baidu.com",
+    "https://www.bing.com"
+  ],
+  "timeout": 8,
+  "school_settings": {},
+  "uu_remote": {
+    "enabled": false,
+    "auto_start": true,
+    "executable": "",
+    "restart_cooldown_seconds": 60
+  }
+}

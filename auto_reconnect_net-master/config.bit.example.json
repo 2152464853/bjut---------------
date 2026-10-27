@@ -1,0 +1,30 @@
+{
+  "school": "bit",
+  "account_env": "CAMPUS_ACCOUNT",
+  "password_env": "CAMPUS_PASSWORD",
+  "check_urls": [
+    "https://www.baidu.com",
+    "https://www.bing.com"
+  ],
+  "timeout": 8,
+  "uu_remote": {
+    "enabled": false,
+    "auto_start": true,
+    "executable": "",
+    "restart_cooldown_seconds": 60
+  },
+  "school_settings": {
+    "wifi_ssid": "BIT-Web",
+    "wifi_profile": "BIT-Web",
+    "wifi_connect_timeout": 60,
+    "portal_url": "http://10.0.0.55",
+    "portal_path": "/srun_portal_pc",
+    "ac_id": "43",
+    "theme": "bit",
+    "username_suffix": "",
+    "timeout": 8,
+    "dhcp_wait_timeout": 30,
+    "wifi_interface": "",
+    "wifi_security": "open"
+  }
+}

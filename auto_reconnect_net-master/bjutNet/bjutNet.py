@@ -157,7 +157,7 @@ class bjutNet(object):
                 print(">>> 宿舍网关返回：", r.text)
                 return ('成功' in r.text or '"result":"1"' in r.text or 'dr1003({"result":"1"' in r.text)
             except Exception as e:
-                print(">>> 宿舍登录报错：", e)
+                print(">>> 宿舍登录报错：", type(e).__name__)
                 return False
 
         else:
@@ -189,7 +189,7 @@ class bjutNet(object):
                 # 你可以稍后在工位断网测试一次，看看日志里的输出
                 return True
             except Exception as e:
-                print(">>> 工位登录报错：", e)
+                print(">>> 工位登录报错：", type(e).__name__)
                 return False
     def login_ipv4(self):
         return self._login('ipv4')
